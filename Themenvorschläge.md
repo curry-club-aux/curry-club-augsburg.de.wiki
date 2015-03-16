@@ -30,3 +30,13 @@ von @Profpatsch:
 * FRP und Ansätze
 * Kategorien & Hask (@iblech)
 * Formale Semantiken erklärt (Wie in “Tackling the Awkward Squad”)
+
+
+* Testen mit QuickCheck (@timjb)
+* Was sind abhängige Typen und wofür sind sie gut? (Mit Beispielen in Idris und/oder Agda) (@timjb)
+* Wofür kann man existentielle Typen einsetzen? (erklärt anhand der Implementierung von optparse-applicative) (@timjb)
+* Stream-orientierte Programmierung mit "pipes" (@timjb)
+* Theoreme beweisen mit Coq (@timjb)
+* Lenses: Getter und Setter in Haskell (@timjb)
+* Webprogrammierung mit GHCJS (@timjb)
+* Liquid Haskell (@timjb)
