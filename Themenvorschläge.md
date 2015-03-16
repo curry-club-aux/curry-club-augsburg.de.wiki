@@ -28,8 +28,13 @@ von @Profpatsch:
 * Wofür kann man existentielle Typen einsetzen? (erklärt anhand der Implementierung von optparse-applicative) (@timjb)
 * Stream-orientierte Programmierung mit "pipes" (@timjb)
 * Lenses: Getter und Setter in Haskell (@timjb)
-* Webprogrammierung mit GHCJS (@timjb)
+* Webprogrammierung auf dem Client mit GHCJS (@timjb)
 * Liquid Haskell (@timjb)
+* Netzwerkprogrammierung
+* Threading/Concurrency
+* Webframeworks
+  * Servant
+  * Yesod (@timjb)
 
 ## Theoretischere Themen
 
@@ -38,3 +43,8 @@ von @Profpatsch:
 * Formale Semantiken erklärt (Wie in “Tackling the Awkward Squad”)
 * Theoreme beweisen mit Coq (@timjb)
 * Funktionale Datenstrukturen (@timjb)
+
+
+## Allgemein
+
+* Kurzvorträge (5-10min) zu eigenen Haskell-Projekten?
