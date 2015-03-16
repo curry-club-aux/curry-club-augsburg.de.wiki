@@ -1,5 +1,3 @@
-von @Profpatsch:
-
 ## Einführende Themen
 
 * Erklärung von Typsignaturen & Currying
