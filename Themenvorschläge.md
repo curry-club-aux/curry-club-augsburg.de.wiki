@@ -8,7 +8,8 @@ von @Profpatsch:
 * Vorstellung von verschiedenen grundlegenden Monaden anhand von
   Beispielen
 * Einfaches Parsing mit Parsec (@iblech)
-* JSON mit Aeson
+* JSON mit Aeson (@timjb)
+* Testen mit QuickCheck (@timjb)
 
 ## Fortgeschrittene Themen
 
@@ -23,20 +24,17 @@ von @Profpatsch:
 * Paketverwaltung mit Nix
 * GUIprogrammierung
 * Grafikprogrammierung
-* Testen mit QuickCheck
+* Was sind abhängige Typen und wofür sind sie gut? (Mit Beispielen in Idris und/oder Agda) (@timjb)
+* Wofür kann man existentielle Typen einsetzen? (erklärt anhand der Implementierung von optparse-applicative) (@timjb)
+* Stream-orientierte Programmierung mit "pipes" (@timjb)
+* Lenses: Getter und Setter in Haskell (@timjb)
+* Webprogrammierung mit GHCJS (@timjb)
+* Liquid Haskell (@timjb)
 
 ## Theoretischere Themen
 
 * FRP und Ansätze
 * Kategorien & Hask (@iblech)
 * Formale Semantiken erklärt (Wie in “Tackling the Awkward Squad”)
-
-
-* Testen mit QuickCheck (@timjb)
-* Was sind abhängige Typen und wofür sind sie gut? (Mit Beispielen in Idris und/oder Agda) (@timjb)
-* Wofür kann man existentielle Typen einsetzen? (erklärt anhand der Implementierung von optparse-applicative) (@timjb)
-* Stream-orientierte Programmierung mit "pipes" (@timjb)
 * Theoreme beweisen mit Coq (@timjb)
-* Lenses: Getter und Setter in Haskell (@timjb)
-* Webprogrammierung mit GHCJS (@timjb)
-* Liquid Haskell (@timjb)
+* Funktionale Datenstrukturen (@timjb)
