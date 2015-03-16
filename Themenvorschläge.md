@@ -7,7 +7,7 @@ von @Profpatsch:
 * Monaden aus mehreren Blickwinkeln erklärt
 * Vorstellung von verschiedenen grundlegenden Monaden anhand von
   Beispielen
-* Einfaches Parsing mit Parsec (Ingo)
+* Einfaches Parsing mit Parsec (@iblech)
 * JSON mit Aeson
 
 ## Fortgeschrittene Themen
@@ -28,5 +28,5 @@ von @Profpatsch:
 ## Theoretischere Themen
 
 * FRP und Ansätze
-* Kategorien & Hask (Ingo)
+* Kategorien & Hask (@iblech)
 * Formale Semantiken erklärt (Wie in “Tackling the Awkward Squad”)
