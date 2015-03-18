@@ -41,6 +41,8 @@
 * Formale Semantiken erklärt (Wie in “Tackling the Awkward Squad”)
 * Theoreme beweisen mit Coq (@timjb)
 * Funktionale Datenstrukturen (@timjb)
+* Tutorial: Wie implementiere ich einen Typchecker / eine (abhängig) typisierte funktionale Programmiersprache? (@timjb)
+* Theoreme für lau (@timjb)
 
 
 ## Allgemein
