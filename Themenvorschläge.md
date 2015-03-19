@@ -33,6 +33,7 @@
 * Webframeworks
   * Servant
   * Yesod (@timjb)
+* Yoneda / Coyoneda
 
 ## Theoretischere Themen
 
