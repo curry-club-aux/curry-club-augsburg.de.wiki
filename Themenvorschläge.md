@@ -33,7 +33,9 @@
 * Webframeworks
   * Servant
   * Yesod (@timjb)
-* Yoneda / Coyoneda
+* Yoneda / Coyoneda (@iblech)
+* Zipper
+* Abgefahrene Programmierung auf Typebene nach Oleg (@iblech)
 
 ## Theoretischere Themen
 
