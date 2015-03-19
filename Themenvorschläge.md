@@ -45,9 +45,11 @@
 * Theoreme beweisen mit Coq (@timjb)
 * Funktionale Datenstrukturen (@timjb)
 * Tutorial: Wie implementiere ich einen Typchecker / eine (abhängig) typisierte funktionale Programmiersprache? (@timjb)
-* Theoreme für lau (@timjb)
+* Theoreme für lau ([@timjb][timjb])
 
 
 ## Allgemein
 
 * Kurzvorträge (5-10min) zu eigenen Haskell-Projekten?
+
+[timjb]: https://github.com/timjb
