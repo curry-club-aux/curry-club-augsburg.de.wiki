@@ -8,8 +8,6 @@
 * Einfaches Parsing mit Parsec ([@iblech][iblech])
 * JSON mit Aeson ([@timjb][timjb])
 * Testen mit QuickCheck ([@timjb][timjb])
-* haddock
-* hoogle
 
 ## Fortgeschrittene Themen
 
@@ -37,7 +35,7 @@
 * Abgefahrene Programmierung auf Typebene nach Oleg ([@iblech][iblech])
 * hlint, pointfree, ...
 
-## Vorstellen bekannter Haskell Projekte
+## Vorstellen bekannter Haskell-Projekte
 
 * Webframeworks
   * Servant
@@ -58,15 +56,19 @@
 * Tutorial: Wie implementiere ich einen Typchecker / eine (abhängig) typisierte funktionale Programmiersprache? ([@timjb][timjb])
 * Theoreme für lau ([@timjb][timjb])
 
+## Kurzvorträge (5-10min)
+
+* eigene Haskell-Projekte
+  * [@maximilianhuber][maximilianhuber]: [maximilian-huber.de](https://github.com/maximilianhuber/maximilian-huber.de)
+  * [@maximilianhuber][maximilianhuber]: [mySortMaildir](https://github.com/maximilianhuber/mySortMaildir)
+  * ...
+* Vim-Plugins für Haskell ([@maximilianhuber][maximilianhuber])
+* haddock
+  * hoogle
 
 ## Allgemein
 
-* Kurzvorträge (5-10min)
-  * eigene Haskell-Projekte
-    * [@maximilianhuber][maximilianhuber]: [maximilian-huber.de](https://github.com/maximilianhuber/maximilian-huber.de)
-    * [@maximilianhuber][maximilianhuber]: [mySortMaildir](https://github.com/maximilianhuber/mySortMaildir)
-    * ...
-  * Vim-Plugins für Haskell ([@maximilianhuber][maximilianhuber])
+* Live programmieren?
 
 [timjb]: https://github.com/timjb
 [iblech]: https://github.com/iblech
