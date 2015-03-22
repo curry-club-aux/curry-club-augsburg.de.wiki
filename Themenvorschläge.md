@@ -63,6 +63,9 @@
 
 * Kurzvorträge (5-10min)
   * eigene Haskell-Projekte
+    * [@maximilianhuber][maximilianhuber]: [maximilian-huber.de](https://github.com/maximilianhuber/maximilian-huber.de)
+    * [@maximilianhuber][maximilianhuber]: [mySortMaildir](https://github.com/maximilianhuber/mySortMaildir)
+    * ...
   * Vim-Plugins für Haskell ([@maximilianhuber][maximilianhuber])
 
 [timjb]: https://github.com/timjb
