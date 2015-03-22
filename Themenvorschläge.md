@@ -9,6 +9,7 @@
 * JSON mit Aeson ([@timjb][timjb])
 * Testen mit QuickCheck ([@timjb][timjb])
 * haddock
+* hoogle
 
 ## Fortgeschrittene Themen
 
@@ -34,6 +35,7 @@
 * Yoneda / Coyoneda ([@iblech][iblech])
 * Zipper
 * Abgefahrene Programmierung auf Typebene nach Oleg ([@iblech][iblech])
+* hlint, pointfree, ...
 
 ## Vorstellen bekannter Haskell Projekte
 
