@@ -62,6 +62,7 @@
   * [@maximilianhuber][maximilianhuber]: [maximilian-huber.de](https://github.com/maximilianhuber/maximilian-huber.de)
   * [@maximilianhuber][maximilianhuber]: [GalFld](https://github.com/maximilianhuber/softwareProjekt)
   * [@maximilianhuber][maximilianhuber]: [mySortMaildir](https://github.com/maximilianhuber/mySortMaildir)
+  * [@timjb][timjb]: [quantities](https://github.com/timjb/quantities) (Idris)
   * ...
 * Vim-Plugins für Haskell ([@maximilianhuber][maximilianhuber])
 * haddock
