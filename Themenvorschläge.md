@@ -8,6 +8,7 @@
 * Einfaches Parsing mit Parsec ([@iblech][iblech])
 * JSON mit Aeson ([@timjb][timjb])
 * Testen mit QuickCheck ([@timjb][timjb])
+* haddock
 
 ## Fortgeschrittene Themen
 
@@ -30,12 +31,20 @@
 * Liquid Haskell ([@timjb][timjb])
 * Netzwerkprogrammierung
 * Threading/Concurrency
-* Webframeworks
-  * Servant
-  * Yesod ([@timjb][timjb])
 * Yoneda / Coyoneda ([@iblech][iblech])
 * Zipper
 * Abgefahrene Programmierung auf Typebene nach Oleg ([@iblech][iblech])
+
+## Vorstellen bekannter Haskell Projekte
+
+* Webframeworks
+  * Servant
+  * Yesod ([@timjb][timjb])
+  * Snap
+  * Happstack
+  * Blaze-Html, Clay, Fay, ... ([Haskell for Web Developers](http://www.stephendiehl.com/posts/haskell_web.html)) ([@maximilianhuber][maximilianhuber])
+* [git-annex](https://github.com/joeyh/git-annex)
+* xmonad
 
 ## Theoretischere Themen
 
@@ -50,7 +59,10 @@
 
 ## Allgemein
 
-* Kurzvorträge (5-10min) zu eigenen Haskell-Projekten?
+* Kurzvorträge (5-10min)
+  * eigene Haskell-Projekte
+  * Vim-Plugins für Haskell ([@maximilianhuber][maximilianhuber])
 
 [timjb]: https://github.com/timjb
 [iblech]: https://github.com/iblech
+[maximilianhuber]: https://github.com/maximilianhuber
