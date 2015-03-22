@@ -60,6 +60,7 @@
 
 * eigene Haskell-Projekte
   * [@maximilianhuber][maximilianhuber]: [maximilian-huber.de](https://github.com/maximilianhuber/maximilian-huber.de)
+  * [@maximilianhuber][maximilianhuber]: [GalFld](https://github.com/maximilianhuber/softwareProjekt)
   * [@maximilianhuber][maximilianhuber]: [mySortMaildir](https://github.com/maximilianhuber/mySortMaildir)
   * ...
 * Vim-Plugins für Haskell ([@maximilianhuber][maximilianhuber])
