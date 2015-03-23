@@ -67,6 +67,7 @@
 * Vim-Plugins für Haskell ([@maximilianhuber][maximilianhuber])
 * haddock
   * hoogle
+* Neue Features in GHC
 
 ## Allgemein
 
