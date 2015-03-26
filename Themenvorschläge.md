@@ -60,8 +60,8 @@
 
 * eigene Haskell-Projekte
   * [@maximilianhuber][maximilianhuber]: [maximilian-huber.de](https://github.com/maximilianhuber/maximilian-huber.de)
-  * [@maximilianhuber][maximilianhuber]: [GalFld](https://github.com/maximilianhuber/softwareProjekt)
   * [@maximilianhuber][maximilianhuber]: [mySortMaildir](https://github.com/maximilianhuber/mySortMaildir)
+  * [@maximilianhuber][maximilianhuber] und [@hackenbergstefan][hackenbergstefan]: [GalFld](https://github.com/maximilianhuber/softwareProjekt)
   * [@timjb][timjb]: [quantities](https://github.com/timjb/quantities) (Idris)
   * ...
 * Vim-Plugins für Haskell ([@maximilianhuber][maximilianhuber])
@@ -77,3 +77,4 @@
 [timjb]: https://github.com/timjb
 [iblech]: https://github.com/iblech
 [maximilianhuber]: https://github.com/maximilianhuber
+[hackenbergstefan]: https://github.com/hackenbergstefan
