@@ -72,7 +72,7 @@
 ## Allgemein
 
 * Live programmieren?
-* Gemeinsames lesen und diskutieren von Büchern wie in einer Reading-Group? (Zum Beispiel HoTT)
+* Gemeinsames diskutieren von Büchern wie in einer Reading-Group? (Zum Beispiel HoTT)
 
 [timjb]: https://github.com/timjb
 [iblech]: https://github.com/iblech
