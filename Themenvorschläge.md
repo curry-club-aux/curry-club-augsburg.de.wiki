@@ -56,6 +56,10 @@
 * Tutorial: Wie implementiere ich einen Typchecker / eine (abhängig) typisierte funktionale Programmiersprache? ([@timjb][timjb])
 * Theoreme für lau ([@timjb][timjb])
 
+## Nicht FP oder Haskell
+
+* Wie funktionieren Brettspiel-AIs? Ich fände es cool, gemeinsam eine Schach-AI zu sezieren. (Ich will irgendwann mal eine gute AI für [Halma](http://de.wikipedia.org/wiki/Halma) entwickeln. Gut definiere ich als "schlägt mich in >= 50% aller Spiele". [@MatthiasHu][MatthiasHu] hat schon eine erste naive AI für [meine Halma-Implementation in Haskell](https://github.com/timjb/halma) geschrieben. Vielleicht finden sich ja weitere Mitstreiter?) -- [@timjb][timjb]
+
 ## Kurzvorträge (5-10min)
 
 * eigene Haskell-Projekte
@@ -76,5 +80,6 @@
 
 [timjb]: https://github.com/timjb
 [iblech]: https://github.com/iblech
+[MatthiasHu]: https://github.com/MatthiasHu
 [maximilianhuber]: https://github.com/maximilianhuber
 [hackenbergstefan]: https://github.com/hackenbergstefan
