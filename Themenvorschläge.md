@@ -46,6 +46,11 @@
 * [git-annex](https://github.com/joeyh/git-annex)
 * xmonad
 
+## Codereadings
+
+* Man kann sehr viel aus dem Quelltext von [Vinyl](https://github.com/VinylRecords/Vinyl) lernen
+* [@timjb][timjb] kann erklären, wie er in [diagrams-rubiks-cube](https://github.com/timjb/diagrams-rubiks-cube) Lens benutzt hat, um frickeligen und fehlerhaften Code zu vermeiden
+
 ## Theoretischere Themen
 
 * FRP und Ansätze
