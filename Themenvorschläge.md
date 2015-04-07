@@ -45,6 +45,7 @@
   * Blaze-Html, Clay, Fay, ... ([Haskell for Web Developers](http://www.stephendiehl.com/posts/haskell_web.html)) ([@maximilianhuber][maximilianhuber])
 * [git-annex](https://github.com/joeyh/git-annex)
 * xmonad
+* [HaLVM](https://github.com/GaloisInc/HaLVM)
 
 ## Codereadings
 
