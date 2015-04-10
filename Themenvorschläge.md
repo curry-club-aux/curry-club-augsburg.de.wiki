@@ -46,6 +46,7 @@
 * [git-annex](https://github.com/joeyh/git-annex)
 * xmonad
 * [HaLVM](https://github.com/GaloisInc/HaLVM)
+* [record](http://nikita-volkov.github.io/record/) von Nikita Volkov
 
 ## Codereadings
 
