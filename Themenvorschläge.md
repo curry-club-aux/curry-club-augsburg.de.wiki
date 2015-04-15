@@ -61,8 +61,9 @@
 * Formale Semantiken erklärt (Wie in “Tackling the Awkward Squad”)
 * Theoreme beweisen mit Coq ([@timjb][timjb])
 * Funktionale Datenstrukturen ([@timjb][timjb])
-* Tutorial: Wie implementiere ich einen Typchecker / eine (abhängig) typisierte funktionale Programmiersprache? ([@timjb][timjb])
+* Tutorial: Wie implementiere ich einen Typchecker / eine (abhängig) typisierte funktionale Programmiersprache? ([@timjb][timjb]) **Unbedingt, ja! --Ingo.**
 * Theoreme für lau ([@timjb][timjb])
+* [Polynomial functors constrained by regular expressions](https://byorgey.wordpress.com/2015/04/14/polynomial-functors-constrained-by-regular-expressions/) (@iblech)
 
 ## Nicht FP oder Haskell
 
