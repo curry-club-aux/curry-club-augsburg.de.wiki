@@ -62,8 +62,9 @@
 * Theoreme beweisen mit Coq ([@timjb][timjb])
 * Funktionale Datenstrukturen ([@timjb][timjb])
 * Tutorial: Wie implementiere ich einen Typchecker / eine (abhängig) typisierte funktionale Programmiersprache? ([@timjb][timjb]) **Unbedingt, ja! --Ingo.**
-* Theoreme für lau ([@timjb][timjb])
+* Theoreme für lau ([@timjb][timjb]) **Das ist ein sehr wichtiges Thema. Unbedingt! --Ingo.**
 * [Polynomial functors constrained by regular expressions](https://byorgey.wordpress.com/2015/04/14/polynomial-functors-constrained-by-regular-expressions/) (@iblech)
+* Fast and Loose Reasoning is Morally Correct (@iblech)
 
 ## Nicht FP oder Haskell
 
