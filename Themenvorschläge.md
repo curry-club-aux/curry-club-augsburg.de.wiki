@@ -34,6 +34,7 @@
 * Zipper
 * Abgefahrene Programmierung auf Typebene nach Oleg ([@iblech][iblech])
 * hlint, pointfree, ...
+* Komonaden. Zum Beispiel für Spreadsheets. https://www.youtube.com/watch?v=F7F-BzOB670 ([@iblech][iblech])
 
 ## Vorstellen bekannter Haskell-Projekte
 
