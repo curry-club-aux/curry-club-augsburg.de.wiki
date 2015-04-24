@@ -9,5 +9,9 @@
 * [Pizzaseminar zu Kategorientheorie](http://pizzaseminar.speicherleck.de/skript1/pizzaseminar.pdf), siehe auch [Was sind und was sollen Kategorien?](http://pizzaseminar.speicherleck.de/was-sollen-kategorien/was-sollen-kategorien.pdf) (Nano-Einführung)
 * [Pizzaseminar zu konstruktiver Logik](http://pizzaseminar.speicherleck.de/skript2/konstruktive-mathematik.pdf)
 
+# Videos
+
+* Die Aufzeichnungen der Oregon Programming Language Summer School: [2010](https://www.cs.uoregon.edu/research/summerschool/summer10/curriculum.html), [2011](https://www.cs.uoregon.edu/research/summerschool/summer11/curriculum.html), [2012](https://www.cs.uoregon.edu/research/summerschool/summer12/curriculum.html), [2013](https://www.cs.uoregon.edu/research/summerschool/summer13/curriculum.html), [2014](https://www.cs.uoregon.edu/research/summerschool/summer14/curriculum.html), [[2015]](https://www.cs.uoregon.edu/research/summerschool/summer15/curriculum.html)
+
 # Unsortiert
 * [Functional Mocking](https://speakerdeck.com/larsrh/functional-mocking)
