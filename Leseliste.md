@@ -17,5 +17,9 @@
 * [Loop School](http://school.looprecur.com/): Monaden, natürliche Transformationen, F-Algebren in Haskell, verschiedene andere Themen aus Informatik und Mathematik)
 * [TheCatsters](https://www.youtube.com/user/TheCatsters): Kategorientheorie
 
+# Interaktiv
+
+* [Software Foundations](http://www.seas.upenn.edu/~bcpierce/sf/current/index.html): vermittelt Grundlagen von (funktionalen) Programmiersprachen, Methoden, um Beweise über deren Eigenschaften zu führen und Coq gleichzeitig
+
 # Unsortiert
 * [Functional Mocking](https://speakerdeck.com/larsrh/functional-mocking)
