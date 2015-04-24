@@ -11,7 +11,7 @@
 
 # Videos
 
-* Die Aufzeichnungen der Oregon Programming Language Summer School: [2010](https://www.cs.uoregon.edu/research/summerschool/summer10/curriculum.html), [2011](https://www.cs.uoregon.edu/research/summerschool/summer11/curriculum.html), [2012](https://www.cs.uoregon.edu/research/summerschool/summer12/curriculum.html), [2013](https://www.cs.uoregon.edu/research/summerschool/summer13/curriculum.html), [2014](https://www.cs.uoregon.edu/research/summerschool/summer14/curriculum.html), [[2015]](https://www.cs.uoregon.edu/research/summerschool/summer15/curriculum.html)
+* Die Aufzeichnungen der Oregon Programming Language Summer School: [2010](https://www.cs.uoregon.edu/research/summerschool/summer10/curriculum.html), [2011](https://www.cs.uoregon.edu/research/summerschool/summer11/curriculum.html), [2012](https://www.cs.uoregon.edu/research/summerschool/summer12/curriculum.html), [2013](https://www.cs.uoregon.edu/research/summerschool/summer13/curriculum.html), [2014](https://www.cs.uoregon.edu/research/summerschool/summer14/curriculum.html), [(2015)](https://www.cs.uoregon.edu/research/summerschool/summer15/curriculum.html)
 
 # Unsortiert
 * [Functional Mocking](https://speakerdeck.com/larsrh/functional-mocking)
