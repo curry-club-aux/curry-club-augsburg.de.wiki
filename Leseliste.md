@@ -23,3 +23,4 @@
 
 # Unsortiert
 * [Functional Mocking](https://speakerdeck.com/larsrh/functional-mocking)
+* [Programming with algebraic effects](https://speakerdeck.com/paperswelove/brandon-bloom-on-programming-with-algebraic-effects-and-handlers-by-andrej-bauer-and-matija-pretnar)
