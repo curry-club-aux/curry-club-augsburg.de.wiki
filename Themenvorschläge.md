@@ -64,8 +64,9 @@
 * Funktionale Datenstrukturen ([@timjb][timjb])
 * Tutorial: Wie implementiere ich einen Typchecker / eine (abhängig) typisierte funktionale Programmiersprache? ([@timjb][timjb]) **Unbedingt, ja! --Ingo.**
 * Theoreme für lau ([@timjb][timjb]) **Das ist ein sehr wichtiges Thema. Unbedingt! --Ingo.**
-* [Polynomial functors constrained by regular expressions](https://byorgey.wordpress.com/2015/04/14/polynomial-functors-constrained-by-regular-expressions/) (@iblech)
-* Fast and Loose Reasoning is Morally Correct (@iblech)
+* [Polynomial functors constrained by regular expressions](https://byorgey.wordpress.com/2015/04/14/polynomial-functors-constrained-by-regular-expressions/) ([@iblech][iblech])
+* Fast and Loose Reasoning is Morally Correct ([@iblech][iblech])
+* [The Algebra of Algebraic Data Types](http://chris-taylor.github.io/blog/2013/02/10/the-algebra-of-algebraic-data-types/)
 
 ## Nicht FP oder Haskell
 
