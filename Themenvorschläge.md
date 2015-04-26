@@ -70,6 +70,7 @@
 ## Nicht FP oder Haskell
 
 * Wie funktionieren Brettspiel-AIs? Ich fände es cool, gemeinsam eine Schach-AI zu sezieren. (Ich will irgendwann mal eine gute AI für [Halma](http://de.wikipedia.org/wiki/Halma) entwickeln. Gut definiere ich als "schlägt mich in >= 50% aller Spiele". [@MatthiasHu][MatthiasHu] hat schon eine erste naive AI für [meine Halma-Implementation in Haskell](https://github.com/timjb/halma) geschrieben. Vielleicht finden sich ja weitere Mitstreiter?) -- [@timjb][timjb]
+* Automatic Differentiation
 
 ## Kurzvorträge (5-10min)
 
