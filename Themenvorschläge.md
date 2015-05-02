@@ -8,6 +8,7 @@
 * Einfaches Parsing mit Parsec ([@iblech][iblech])
 * JSON mit Aeson ([@timjb][timjb])
 * Testen mit QuickCheck ([@timjb][timjb])
+* [MemoTrie](https://hackage.haskell.org/package/MemoTrie)
 
 ## Fortgeschrittene Themen
 
