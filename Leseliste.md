@@ -2,6 +2,11 @@
 * **[Dem sigfpe sein Blog](http://blog.sigfpe.com/)**
 * [Andrej Bauer. Five stages of accepting constructive mathematics](https://video.ias.edu/members/1213/0318-AndrejBauer)
 
+# Blogs (außer das von sigfpe)
+* [The Comonad.Reader](http://comonad.com/reader/) (Blog von Edward Kmett, auch mit Beiträgen von Dan Doel)
+* [Das Blog von Mike Stay](https://reperiendi.wordpress.com)
+* [Das Blog von Andrej Bauer](http://math.andrej.com/)
+
 # Klassische Artikel
 * [John Hughes. Why functional programming matters](http://www.cse.chalmers.se/~rjmh/Papers/whyfp.pdf)
 
