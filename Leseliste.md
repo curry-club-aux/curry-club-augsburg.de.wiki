@@ -36,3 +36,4 @@
 * [Functional Mocking](https://speakerdeck.com/larsrh/functional-mocking)
 * [Programming with algebraic effects](https://speakerdeck.com/paperswelove/brandon-bloom-on-programming-with-algebraic-effects-and-handlers-by-andrej-bauer-and-matija-pretnar)
 * [Programming with Pipes](https://docs.google.com/file/d/0B60EFlB9qDBNVkM4VlM2Tk1hUHM/edit)
+* [Introducing Speculation](http://comonad.com/reader/wp-content/uploads/2010/07/Speculation.pdf)
