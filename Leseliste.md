@@ -24,7 +24,7 @@
 
 # Interaktiv
 
-* [Software Foundations](http://www.seas.upenn.edu/~bcpierce/sf/current/index.html): vermittelt Grundlagen von (funktionalen) Programmiersprachen, Methoden, um Beweise über deren Eigenschaften zu führen und Coq gleichzeitig
+* [Software Foundations](http://www.seas.upenn.edu/~bcpierce/sf/current/index.html): Die ersten Kapitel sind eine Einführung in Coq. Dann werden Grundlagen von funktionalen Programmiersprachen erklärt und Coq benutzt, um Beweise über deren Eigenschaften zu führen. Nach und nach kommen immer mehr Sprachfeatures hinzu und man sieht, welche Eigenschaften erhalten bleiben und wie man Beweise ändern muss, oder an welcher Stelle mit dem neuen Feature genau scheitern.
 
 # Unsortiert
 * [Functional Mocking](https://speakerdeck.com/larsrh/functional-mocking)
