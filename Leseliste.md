@@ -6,6 +6,7 @@
 * [The Comonad.Reader](http://comonad.com/reader/) (Blog von Edward Kmett, auch mit Beiträgen von Dan Doel)
 * [Das Blog von Mike Stay](https://reperiendi.wordpress.com)
 * [Das Blog von Andrej Bauer](http://math.andrej.com/)
+* [Das Blog von Oliver Charles](https://ocharles.org.uk/blog/): Bringt in der Adventzeit einen Kalender mit Haskell-Themen
 
 # Klassische Artikel
 * [John Hughes. Why functional programming matters](http://www.cse.chalmers.se/~rjmh/Papers/whyfp.pdf)
