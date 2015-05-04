@@ -22,6 +22,7 @@
 
 # Videos
 
+* Eine liste im von [wiki.haskell.org](https://wiki.haskell.org/Video_presentations)
 * Die Aufzeichnungen der Oregon Programming Language Summer School: [2010](https://www.cs.uoregon.edu/research/summerschool/summer10/curriculum.html), [2011](https://www.cs.uoregon.edu/research/summerschool/summer11/curriculum.html), [2012](https://www.cs.uoregon.edu/research/summerschool/summer12/curriculum.html), [2013](https://www.cs.uoregon.edu/research/summerschool/summer13/curriculum.html), [2014](https://www.cs.uoregon.edu/research/summerschool/summer14/curriculum.html), [(2015)](https://www.cs.uoregon.edu/research/summerschool/summer15/curriculum.html), insbesondere
   * Type Theory Foundations, Robert Harper, 2014
   * Designing Dependently-Typed Programming Languages, Stephanie Weirich, 2014
@@ -38,3 +39,6 @@
 * [Programming with Pipes](https://docs.google.com/file/d/0B60EFlB9qDBNVkM4VlM2Tk1hUHM/edit)
 * [Introducing Speculation](http://comonad.com/reader/wp-content/uploads/2010/07/Speculation.pdf)
 * [Lenses are the coalgebras for the costate comonad](https://patternsinfp.wordpress.com/2011/01/31/lenses-are-the-coalgebras-for-the-costate-comonad/)
+* [Typeclassopedia](https://wiki.haskell.org/Typeclassopedia)
+* Stephen Diehl: [Write you a Haskell](http://dev.stephendiehl.com/fun/)
+* Stephen Diehl: [What I Wish I Knew When Learning Haskell](http://dev.stephendiehl.com/hask/) (noch nicht fertig, 04.05.2015)
