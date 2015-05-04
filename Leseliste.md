@@ -1,6 +1,7 @@
 # Whoa
 * **[Dem sigfpe sein Blog](http://blog.sigfpe.com/)**
 * [Andrej Bauer. Five stages of accepting constructive mathematics](https://video.ias.edu/members/1213/0318-AndrejBauer)
+* Stephen Diehl: [What I Wish I Knew When Learning Haskell](http://dev.stephendiehl.com/hask/)
 
 # Blogs (außer das von sigfpe)
 * [The Comonad.Reader](http://comonad.com/reader/) (Blog von Edward Kmett, auch mit Beiträgen von Dan Doel)
@@ -40,5 +41,4 @@
 * [Introducing Speculation](http://comonad.com/reader/wp-content/uploads/2010/07/Speculation.pdf)
 * [Lenses are the coalgebras for the costate comonad](https://patternsinfp.wordpress.com/2011/01/31/lenses-are-the-coalgebras-for-the-costate-comonad/)
 * [Typeclassopedia](https://wiki.haskell.org/Typeclassopedia)
-* Stephen Diehl: [Write you a Haskell](http://dev.stephendiehl.com/fun/)
-* Stephen Diehl: [What I Wish I Knew When Learning Haskell](http://dev.stephendiehl.com/hask/) (noch nicht fertig, 04.05.2015)
+* Stephen Diehl: [Write you a Haskell](http://dev.stephendiehl.com/fun/) (noch nicht fertig, 04.05.2015)
