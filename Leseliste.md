@@ -8,6 +8,7 @@
 * [Das Blog von Mike Stay](https://reperiendi.wordpress.com)
 * [Das Blog von Andrej Bauer](http://math.andrej.com/)
 * [Das Blog von Oliver Charles](https://ocharles.org.uk/blog/): Bringt in der Adventzeit einen Kalender mit Haskell-Themen
+* [Haskell for all](http://www.haskellforall.com/) (Blog von Gabriel Gonzalez)
 
 # Klassische Artikel
 * [John Hughes. Why functional programming matters](http://www.cse.chalmers.se/~rjmh/Papers/whyfp.pdf)
