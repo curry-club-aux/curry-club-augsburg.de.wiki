@@ -1,6 +1,7 @@
 # Whoa
 * **[Dem sigfpe sein Blog](http://blog.sigfpe.com/)**
 * [Andrej Bauer. Five stages of accepting constructive mathematics](https://video.ias.edu/members/1213/0318-AndrejBauer)
+* [Martin Escardó. Seemingly impossible functional programs](http://math.andrej.com/2007/09/28/seemingly-impossible-functional-programs/)
 * Stephen Diehl: [What I Wish I Knew When Learning Haskell](http://dev.stephendiehl.com/hask/)
 
 # Blogs (außer das von sigfpe)
