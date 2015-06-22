@@ -44,3 +44,6 @@
 * [Lenses are the coalgebras for the costate comonad](https://patternsinfp.wordpress.com/2011/01/31/lenses-are-the-coalgebras-for-the-costate-comonad/)
 * [Typeclassopedia](https://wiki.haskell.org/Typeclassopedia)
 * Stephen Diehl: [Write you a Haskell](http://dev.stephendiehl.com/fun/) (noch nicht fertig, 04.05.2015)
+
+# Andere Leselisten
+* [PLT](http://steshaw.org/plt/): “A path to enlightenment in Programming Language Theory”
