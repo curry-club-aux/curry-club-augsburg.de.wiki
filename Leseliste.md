@@ -47,3 +47,4 @@
 
 # Andere Leselisten
 * [PLT](http://steshaw.org/plt/): “A path to enlightenment in Programming Language Theory”
+* [learn-tt](https://github.com/jozefg/learn-tt): Typtheorie-Leseliste
