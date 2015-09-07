@@ -58,7 +58,7 @@
 
 ## Theoretischere Themen
 
-* FRP und Ansätze
+* FRP und Ansätze ([@lukasepple][lukasepple] auch konkret an frpnow)
 * Kategorien & Hask ([@iblech][iblech])
 * Formale Semantiken erklärt (Wie in “Tackling the Awkward Squad”)
 * Theoreme beweisen mit Coq ([@timjb][timjb])
