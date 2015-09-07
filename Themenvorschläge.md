@@ -91,9 +91,12 @@
 
 * Live programmieren?
 * Gemeinsames diskutieren von Büchern wie in einer Reading-Group? (Zum Beispiel HoTT)
+* Code Review (in kleinen Gruppen)?
+* Quelltextlesung? in großem oder kleinem Rahmen
 
 [timjb]: https://github.com/timjb
 [iblech]: https://github.com/iblech
+[lukasepple]: https://github.com/lukasepple
 [MatthiasHu]: https://github.com/MatthiasHu
 [maximilianhuber]: https://github.com/maximilianhuber
 [hackenbergstefan]: https://github.com/hackenbergstefan
