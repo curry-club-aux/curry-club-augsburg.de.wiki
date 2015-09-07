@@ -40,7 +40,7 @@
 ## Vorstellen bekannter Haskell-Projekte
 
 * Webframeworks
-  * Servant
+  * Servant (evtl. [@lukasepple][lukasepple])
   * Yesod ([@timjb][timjb])
   * Snap
   * Happstack
