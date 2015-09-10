@@ -15,7 +15,6 @@
 * Monadentransformatoren
 * Arrows
 * Applicative
-* FRP anhand von $Bibliothek
 * Kombinatoren an verschiedenen Beispielen
 * Eigene Monaden/Monoide bauen und die Einhaltung der Gesetze überprüfen
 * Logikprogrammierung
