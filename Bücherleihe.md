@@ -1,4 +1,4 @@
-[@timjb][timjb] verleiht an interessierte Leser:
+# [@timjb][timjb] verleiht
 
 * [Functional Differential Geometry](http://www.amazon.de/Functional-Differential-Geometry-Gerald-Sussman/dp/0262019345) von Gerald Jay Sussman, Jack Wisdom und Will Farr
 * [The HoTT book](http://homotopytypetheory.org/book/)
@@ -7,4 +7,8 @@
 * The Art of Computer Programming Band 1-4a von Donald Knuth
 * [Logicomix](http://en.wikipedia.org/wiki/Logicomix)
 
+# [@lukasepple][lukasepple] verleiht
+* [Land of Lisp](http://landoflisp.com/) als PDF
+
+[lukasepple]: https://github.com/lukasepple
 [timjb]: https://github.com/timjb
