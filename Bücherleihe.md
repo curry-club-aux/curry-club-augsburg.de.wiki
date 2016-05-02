@@ -6,7 +6,7 @@
 * [Learn You a Haskell for Great Good!](http://learnyouahaskell.com/) von Miran Lipovača
 * The Art of Computer Programming Band 1-4a von Donald Knuth
 * [Logicomix](http://en.wikipedia.org/wiki/Logicomix)
-* Practical Foundations for Programming Languages
+* Practical Foundations for Programming Languages (2nd edition)
 
 # [@lukasepple][lukasepple] verleiht
 * [Land of Lisp](http://landoflisp.com/) als PDF
