@@ -7,6 +7,7 @@
 * The Art of Computer Programming Band 1-4a von Donald Knuth
 * [Logicomix](http://en.wikipedia.org/wiki/Logicomix)
 * Practical Foundations for Programming Languages (2nd edition)
+* (Implementing Mathematics with The Nuprl Proof Development System)[http://www.nuprl.org/book/]
 
 # [@lukasepple][lukasepple] verleiht
 * [Land of Lisp](http://landoflisp.com/) als PDF
