@@ -10,6 +10,7 @@
 * [Das Blog von Andrej Bauer](http://math.andrej.com/)
 * [Das Blog von Oliver Charles](https://ocharles.org.uk/blog/): Bringt in der Adventzeit einen Kalender mit Haskell-Themen
 * [Haskell for all](http://www.haskellforall.com/) (Blog von Gabriel Gonzalez)
+* [Programming Cafe](https://bartoszmilewski.com/) (Blog von Bartosz Milewki zu Kategorientheorie, Haskell, Nebenläufigkeit und C++)
 
 # Klassische Artikel
 * [John Hughes. Why functional programming matters](http://www.cse.chalmers.se/~rjmh/Papers/whyfp.pdf)
@@ -31,6 +32,7 @@
   * Designing Dependently-Typed Programming Languages, Stephanie Weirich, 2014
 * [Loop School](http://school.looprecur.com/): Monaden, natürliche Transformationen, F-Algebren in Haskell, verschiedene andere Themen aus Informatik und Mathematik)
 * [TheCatsters](https://www.youtube.com/user/TheCatsters): Kategorientheorie
+* [Category Theory for Programmers](https://www.youtube.com/playlist?list=PLbgaMIhjbmEnaH_LTkxLI7FMa2HsnawM_): Gut verständliche Vorlesung von Bartosz Milewski in 20 Folgen
 
 # Interaktiv
 
