@@ -39,7 +39,7 @@
 ## Vorstellen bekannter Haskell-Projekte
 
 * Webframeworks
-  * Servant (evtl. [@lukasepple][lukasepple])
+  * Servant
   * Yesod ([@timjb][timjb])
   * Snap
   * Happstack
@@ -57,7 +57,6 @@
 
 ## Theoretischere Themen
 
-* FRP und Ansätze ([@lukasepple][lukasepple] auch konkret an frpnow)
 * Kategorien & Hask ([@iblech][iblech])
 * Formale Semantiken erklärt (Wie in “Tackling the Awkward Squad”)
 * Theoreme beweisen mit Coq ([@timjb][timjb])
@@ -75,8 +74,7 @@
 
 ## Lisp
 * Scheme
-* Common Lisp (als Rückblick auf das verlassene Schiff) ([@lukasepple][lukasepple])
-* Lisp-Geschichte und -Philosphien ([@lukasepple][lukasepple])
+* Common Lisp
 
 ## Kurzvorträge (5-10min)
 
@@ -100,7 +98,6 @@
 
 [timjb]: https://github.com/timjb
 [iblech]: https://github.com/iblech
-[lukasepple]: https://github.com/lukasepple
 [MatthiasHu]: https://github.com/MatthiasHu
 [maximilianhuber]: https://github.com/maximilianhuber
 [hackenbergstefan]: https://github.com/hackenbergstefan
